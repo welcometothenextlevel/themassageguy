@@ -3,19 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Massage Guy | Remedial &amp; Relaxation Massage in Albury, Wodonga &amp; Wangaratta</title>
-<meta name="description" content="Qualified remedial massage therapist in Albury. Remedial and relaxation massage plus sports taping, in our Albury room or mobile to you in Albury, Wodonga, Wangaratta and surrounding areas. Mon–Fri, 9am–5pm.">
+<title>Remedial Massage Albury | My Massage Guy</title>
+<meta name="description" content="Qualified remedial massage therapist in Albury offering clinic and mobile appointments across Albury, Wodonga and Wangaratta. Book with Troy.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#010717">
 <link rel="canonical" href="https://mymassageguy.com.au/">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/favicon.png">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="My Massage Guy | Remedial &amp; Relaxation Massage, Albury">
-<meta property="og:description" content="Remedial and relaxation massage and sports taping with Troy. Clinic room in Albury, mobile across Albury, Wodonga and Wangaratta.">
+<meta property="og:site_name" content="My Massage Guy">
+<meta property="og:title" content="Remedial Massage Albury | My Massage Guy">
+<meta property="og:description" content="Qualified remedial massage therapist offering clinic and mobile appointments across Albury, Wodonga and Wangaratta.">
 <meta property="og:url" content="https://mymassageguy.com.au/">
-<meta property="og:image" content="assets/img/logo-lockup.png">
+<meta property="og:image" content="https://mymassageguy.com.au/assets/img/logo-lockup.png">
+<meta property="og:image:width" content="1134">
+<meta property="og:image:height" content="438">
+<meta property="og:image:alt" content="My Massage Guy remedial massage in Albury">
 <meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Remedial Massage Albury | My Massage Guy">
+<meta name="twitter:description" content="Clinic and mobile remedial massage across Albury, Wodonga and Wangaratta.">
+<meta name="twitter:image" content="https://mymassageguy.com.au/assets/img/logo-lockup.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,39 +34,79 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HealthAndBeautyBusiness",
-  "additionalType": "https://schema.org/MedicalBusiness",
-  "name": "My Massage Guy",
-  "description": "Remedial massage, relaxation massage and sports taping in Albury, with mobile appointments across Albury, Wodonga, Wangaratta and surrounding areas.",
-  "url": "https://mymassageguy.com.au/",
-  "telephone": "+61437679615",
-  "email": "troy@mymassageguy.com.au",
-  "image": "https://mymassageguy.com.au/assets/img/logo-lockup.png",
-  "priceRange": "$65 - $100",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1 Hayden Way",
-    "addressLocality": "Glenroy",
-    "addressRegion": "NSW",
-    "postalCode": "2640",
-    "addressCountry": "AU"
-  },
-  "areaServed": ["Albury", "Wodonga", "Wangaratta", "Lavington", "Thurgoona", "Corowa", "Rutherglen"],
-  "openingHoursSpecification": [{
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    "opens": "09:00",
-    "closes": "17:00"
-  }],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Massage services",
-    "itemListElement": [
-      { "@type": "Offer", "name": "Remedial Massage – 60 minutes", "price": "100", "priceCurrency": "AUD" },
-      { "@type": "Offer", "name": "Remedial Massage – 30 minutes", "price": "65", "priceCurrency": "AUD" },
-      { "@type": "Offer", "name": "Relaxation Massage – 60 minutes", "price": "100", "priceCurrency": "AUD" }
-    ]
-  }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mymassageguy.com.au/#website",
+      "url": "https://mymassageguy.com.au/",
+      "name": "My Massage Guy",
+      "inLanguage": "en-AU",
+      "publisher": { "@id": "https://mymassageguy.com.au/#business" }
+    },
+    {
+      "@type": "HealthAndBeautyBusiness",
+      "@id": "https://mymassageguy.com.au/#business",
+      "name": "My Massage Guy",
+      "description": "Qualified remedial massage therapist offering remedial massage, relaxation massage and sports taping from a clinic in Glenroy, Albury, with mobile appointments across Albury, Wodonga and Wangaratta.",
+      "url": "https://mymassageguy.com.au/",
+      "telephone": "+61437679615",
+      "email": "troy@mymassageguy.com.au",
+      "image": "https://mymassageguy.com.au/assets/img/logo-lockup.png",
+      "logo": "https://mymassageguy.com.au/assets/img/logo-lockup.png",
+      "priceRange": "AUD 65-100",
+      "currenciesAccepted": "AUD",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1 Hayden Way",
+        "addressLocality": "Glenroy",
+        "addressRegion": "NSW",
+        "postalCode": "2640",
+        "addressCountry": "AU"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=1%20Hayden%20Way%2C%20Glenroy%20NSW%202640",
+      "areaServed": [
+        { "@type": "City", "name": "Albury", "containedInPlace": { "@type": "State", "name": "New South Wales" } },
+        { "@type": "City", "name": "Wodonga", "containedInPlace": { "@type": "State", "name": "Victoria" } },
+        { "@type": "City", "name": "Wangaratta", "containedInPlace": { "@type": "State", "name": "Victoria" } },
+        { "@type": "Place", "name": "Lavington, New South Wales" },
+        { "@type": "Place", "name": "Thurgoona, New South Wales" }
+      ],
+      "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "17:00"
+      }],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Massage services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "price": "100",
+            "priceCurrency": "AUD",
+            "itemOffered": { "@type": "Service", "name": "Remedial massage – 60 minutes" }
+          },
+          {
+            "@type": "Offer",
+            "price": "65",
+            "priceCurrency": "AUD",
+            "itemOffered": { "@type": "Service", "name": "Remedial massage – 30 minutes" }
+          },
+          {
+            "@type": "Offer",
+            "price": "100",
+            "priceCurrency": "AUD",
+            "itemOffered": { "@type": "Service", "name": "Relaxation massage – 60 minutes" }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Sports taping" }
+          }
+        ]
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -107,13 +156,14 @@
       <p class="eyebrow">Albury &nbsp;·&nbsp; Wodonga &nbsp;·&nbsp; Wangaratta</p>
 
       <h1 class="hero__title">
-        Remedial massage that<br>
+        Remedial massage in Albury<br>
         gets you <em>moving</em> again.
       </h1>
 
       <p class="hero__lead">
-        Hands-on remedial work for the aches that keep coming back — plus relaxation massage
-        and sports taping. Come to the room in Albury, or I'll come to you.
+        Personalised remedial massage for the aches that keep coming back — plus relaxation
+        massage and sports taping. Visit the Glenroy clinic or book a mobile appointment
+        across Albury, Wodonga or Wangaratta.
       </p>
 
       <div class="hero__actions">
@@ -163,7 +213,7 @@
     <div class="wrap">
       <header class="sec-head">
         <p class="eyebrow">What I do</p>
-        <h2 class="sec-title">Three ways I can help</h2>
+        <h2 class="sec-title">Massage services in Albury</h2>
         <p class="sec-lead">
           Every session starts with a short chat about what's bothering you and what you need
           your body to do. From there the work is tailored — firm and specific, or slow and
@@ -293,7 +343,7 @@
     <div class="wrap mobile__grid">
       <div class="mobile__copy">
         <p class="eyebrow">Mobile service</p>
-        <h2 class="sec-title">I'll bring the table to you</h2>
+        <h2 class="sec-title">Mobile massage across Albury and the Border</h2>
         <p>
           Not everyone can get to a clinic — new parents, shift workers, farmers mid-season,
           anyone whose back is bad enough that driving is the last thing they want to do.
