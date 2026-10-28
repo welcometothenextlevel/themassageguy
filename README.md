@@ -28,8 +28,8 @@ assets/img/           logo lockup, logo mark and favicon (keyed out of the suppl
 | Phone | 0437 679 615 |
 | Email | troy@mymassageguy.com.au |
 | Hours | Monday – Friday, 9am – 5pm |
-| Remedial | $100 / 60 min · $65 / 30 min |
-| Relaxation | $100 / 60 min |
+| Remedial | $120 / 60 min · $75 / 30 min |
+| Relaxation | $120 / 60 min |
 | Sports taping | price on enquiry |
 | Clinic | 1 Hayden Way, Glenroy NSW 2640 |
 | Mobile | Albury, Wodonga, Wangaratta and surrounds |
