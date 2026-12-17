@@ -300,7 +300,7 @@ ul,ol{margin:0; padding:0; list-style:none}
 
 /* ── About ─────────────────────────────────────────────────── */
 .about__grid{display:grid; grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr); gap:clamp(36px,6vw,80px); align-items:center}
-.about__mark img{width:min(100%,360px); margin-inline:auto; filter:drop-shadow(0 24px 50px rgba(0,0,0,.5))}
+.about__photo img{width:min(100%,380px); margin-inline:auto}
 .about__lead{font-size:20px; color:#d5deed !important}
 .creds{margin-top:30px; display:grid; gap:12px}
 .creds li{
@@ -416,6 +416,9 @@ ul,ol{margin:0; padding:0; list-style:none}
 
 .btn--line{border-color:#b9c5d6; color:var(--ink)}
 .btn--line:hover{border-color:var(--blue); color:var(--blue-dark)}
+.book__troy{display:flex; align-items:center; gap:18px; margin-top:26px}
+.book__troy img{flex:0 0 auto; width:92px}
+.book__troy p{font-weight:500; color:var(--ink); line-height:1.45}
 .book__actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px}
 .book__actions .btn{padding-inline:24px}
 
@@ -564,8 +567,8 @@ ul,ol{margin:0; padding:0; list-style:none}
   .cards{grid-template-columns:1fr; max-width:620px; margin-inline:auto}
   .pricing__inner,.mobile__grid,.about__grid,.faq__inner,.book__grid,.svc__grid{grid-template-columns:1fr}
   .sec-head--left{max-width:none}
-  .about__mark{order:-1}
-  .about__mark img{width:min(60%,230px)}
+  .about__photo{order:-1}
+  .about__photo img{width:min(72%,280px)}
   .mobile__copy p{max-width:none}
   .footer__inner{grid-template-columns:1fr .7fr 1.1fr}
   .footer__brand{grid-column:1 / -1}

@@ -22,7 +22,7 @@ robots.txt            crawler access rules and sitemap location
 sitemap.xml           canonical URL submitted to search engines
 assets/css/style.css  all styles, mobile-first breakpoints at 1080 / 960 / 620px
 assets/js/main.js     sticky header, mobile menu, services dropdown, scroll reveals, FAQ accordion, booking form
-assets/img/           logo lockup, logo mark and favicon (keyed out of the supplied artwork)
+assets/img/           logo lockup, logo mark, favicon and Troy's portrait (cropped to its ring)
 ```
 
 ## Business details baked into the site
