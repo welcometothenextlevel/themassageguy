@@ -1,7 +1,7 @@
 # My Massage Guy — mymassageguy.com.au
 
-Marketing site for My Massage Guy (Troy Petersen) — remedial massage, relaxation massage
-and sports taping in Albury, with mobile appointments across Albury, Wodonga, Wangaratta
+Marketing site for My Massage Guy (Troy Petersen) — remedial massage, relaxation massage,
+sports taping and dry needling in Albury, with mobile appointments across Albury, Wodonga, Wangaratta
 and surrounding areas.
 
 Static site — no build step, no dependencies. Open `index.html` or serve the folder.
@@ -13,11 +13,15 @@ python3 -m http.server 8000
 ## Structure
 
 ```
-index.html            single-page site (hero, services, pricing, mobile area, about, FAQ, booking)
+index.html            main page (hero, services, pricing, mobile area, about, FAQ, booking)
+remedial-massage-albury.html     one page per service, linked without the .html
+relaxation-massage-albury.html
+sports-taping-albury.html
+dry-needling-albury.html
 robots.txt            crawler access rules and sitemap location
 sitemap.xml           canonical URL submitted to search engines
 assets/css/style.css  all styles, mobile-first breakpoints at 1080 / 960 / 620px
-assets/js/main.js     sticky header, mobile menu, scroll reveals, FAQ accordion, booking form
+assets/js/main.js     sticky header, mobile menu, services dropdown, scroll reveals, FAQ accordion, booking form
 assets/img/           logo lockup, logo mark and favicon (keyed out of the supplied artwork)
 ```
 
@@ -31,11 +35,16 @@ assets/img/           logo lockup, logo mark and favicon (keyed out of the suppl
 | Remedial | $120 / 60 min · $75 / 30 min |
 | Relaxation | $120 / 60 min |
 | Sports taping | price on enquiry |
+| Dry needling | $120 / 60 min · $75 / 30 min (shoulders, arms, back, legs) |
 | Clinic | 1 Hayden Way, Glenroy NSW 2640 |
 | Mobile | Albury, Wodonga, Wangaratta and surrounds |
 
 ## Notes
 
+- The header, footer and booking form are repeated in all five HTML files, so a change to a
+  price, phone number or menu item has to be made in each of them.
+- When `style.css` or `main.js` changes, raise the `?v=` number in all five files so returning
+  visitors don't get the old copy.
 - The booking form has no backend: it opens the visitor's mail client with the enquiry
   pre-filled and addressed to `troy@mymassageguy.com.au`. Swapping in a form service
   (Formspree, Netlify Forms, etc.) is a one-line change in `assets/js/main.js`.

@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 
 <script type="application/ld+json">
 {
@@ -47,7 +47,7 @@
       "@type": "HealthAndBeautyBusiness",
       "@id": "https://mymassageguy.com.au/#business",
       "name": "My Massage Guy",
-      "description": "Qualified remedial massage therapist offering remedial massage, relaxation massage and sports taping from a clinic in Glenroy, Albury, with mobile appointments across Albury, Wodonga and Wangaratta.",
+      "description": "Qualified remedial massage therapist offering remedial massage, relaxation massage, sports taping and dry needling from a clinic in Glenroy, Albury, with mobile appointments across Albury, Wodonga and Wangaratta.",
       "url": "https://mymassageguy.com.au/",
       "telephone": "+61437679615",
       "email": "troy@mymassageguy.com.au",
@@ -85,23 +85,35 @@
             "@type": "Offer",
             "price": "120",
             "priceCurrency": "AUD",
-            "itemOffered": { "@type": "Service", "name": "Remedial massage – 60 minutes" }
+            "itemOffered": { "@type": "Service", "name": "Remedial massage – 60 minutes", "url": "https://mymassageguy.com.au/remedial-massage-albury" }
           },
           {
             "@type": "Offer",
             "price": "75",
             "priceCurrency": "AUD",
-            "itemOffered": { "@type": "Service", "name": "Remedial massage – 30 minutes" }
+            "itemOffered": { "@type": "Service", "name": "Remedial massage – 30 minutes", "url": "https://mymassageguy.com.au/remedial-massage-albury" }
           },
           {
             "@type": "Offer",
             "price": "120",
             "priceCurrency": "AUD",
-            "itemOffered": { "@type": "Service", "name": "Relaxation massage – 60 minutes" }
+            "itemOffered": { "@type": "Service", "name": "Relaxation massage – 60 minutes", "url": "https://mymassageguy.com.au/relaxation-massage-albury" }
           },
           {
             "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Sports taping" }
+            "itemOffered": { "@type": "Service", "name": "Sports taping", "url": "https://mymassageguy.com.au/sports-taping-albury" }
+          },
+          {
+            "@type": "Offer",
+            "price": "120",
+            "priceCurrency": "AUD",
+            "itemOffered": { "@type": "Service", "name": "Dry needling – 60 minutes", "url": "https://mymassageguy.com.au/dry-needling-albury" }
+          },
+          {
+            "@type": "Offer",
+            "price": "75",
+            "priceCurrency": "AUD",
+            "itemOffered": { "@type": "Service", "name": "Dry needling – 30 minutes", "url": "https://mymassageguy.com.au/dry-needling-albury" }
           }
         ]
       }
@@ -130,7 +142,18 @@
     </a>
 
     <nav class="nav" id="nav" aria-label="Primary">
-      <a href="#services">Services</a>
+      <div class="nav__group" id="nav-services">
+        <a href="#services">Services</a>
+        <button class="nav__toggle" type="button" aria-label="Show all services" aria-expanded="false" aria-controls="nav-sub">
+          <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg>
+        </button>
+        <div class="nav__sub" id="nav-sub">
+          <a href="/remedial-massage-albury">Remedial Massage</a>
+          <a href="/relaxation-massage-albury">Relaxation Massage</a>
+          <a href="/sports-taping-albury">Sports Taping</a>
+          <a href="/dry-needling-albury">Dry Needling</a>
+        </div>
+      </div>
       <a href="#pricing">Pricing</a>
       <a href="#mobile">Mobile Service</a>
       <a href="#about">About Troy</a>
@@ -162,7 +185,7 @@
 
       <p class="hero__lead">
         Personalised remedial massage for the aches that keep coming back — plus relaxation
-        massage and sports taping. Visit the Glenroy clinic or book a mobile appointment
+        massage, sports taping and dry needling. Visit the Glenroy clinic or book a mobile appointment
         across Albury, Wodonga or Wangaratta.
       </p>
 
@@ -240,6 +263,7 @@
             <li>Postural and desk-related pain</li>
           </ul>
           <p class="card__price">60 min $120 &nbsp;·&nbsp; 30 min $75</p>
+          <a class="card__link" href="/remedial-massage-albury">About remedial massage</a>
         </article>
 
         <article class="card">
@@ -259,6 +283,7 @@
             <li>Gift for someone who never stops</li>
           </ul>
           <p class="card__price">60 min $120</p>
+          <a class="card__link" href="/relaxation-massage-albury">About relaxation massage</a>
         </article>
 
         <article class="card">
@@ -278,6 +303,27 @@
             <li>Standalone appointments available</li>
           </ul>
           <p class="card__price">Price on enquiry</p>
+          <a class="card__link" href="/sports-taping-albury">About sports taping</a>
+        </article>
+
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><g class="stroke"><g transform="rotate(35 24 26)"><rect x="21" y="1" width="6" height="14" rx="3"/><path d="M24 15v21"/></g><path d="M6 34c6-4 12-4 18 0s12 4 18 0"/><path d="M6 43c6-4 12-4 18 0s12 4 18 0"/></g></svg>
+          </div>
+          <h3>Dry Needling</h3>
+          <p>
+            Very thin needles placed into the tight spots in a muscle, to help ease tension that
+            stretching hasn't shifted. Nothing is injected. Book it by itself, or have it
+            included in a massage session.
+          </p>
+          <ul class="ticks">
+            <li>Shoulders</li>
+            <li>Arms</li>
+            <li>Back</li>
+            <li>Legs</li>
+          </ul>
+          <p class="card__price">60 min $120 &nbsp;·&nbsp; 30 min $75</p>
+          <a class="card__link" href="/dry-needling-albury">About dry needling</a>
         </article>
       </div>
     </div>
@@ -329,10 +375,27 @@
           <span class="rate__dots" aria-hidden="true"></span>
           <p class="rate__price rate__price--sm">Enquire</p>
         </div>
+        <div class="rate">
+          <div class="rate__name">
+            <h3>Dry Needling</h3>
+            <p>60 minutes</p>
+          </div>
+          <span class="rate__dots" aria-hidden="true"></span>
+          <p class="rate__price">$120</p>
+        </div>
+        <div class="rate">
+          <div class="rate__name">
+            <h3>Dry Needling</h3>
+            <p>30 minutes</p>
+          </div>
+          <span class="rate__dots" aria-hidden="true"></span>
+          <p class="rate__price">$75</p>
+        </div>
       </div>
 
       <p class="pricing__note">
-        Prices are in AUD and include GST where applicable. Mobile appointments outside the
+        Prices are in AUD and include GST where applicable. Dry needling covers the shoulders,
+        arms, back and legs, and can also be included in a massage session. Mobile appointments outside the
         listed areas — just ask, and I'll let you know what's possible.
       </p>
     </div>
@@ -474,6 +537,14 @@
           </p>
         </details>
         <details>
+          <summary>What is dry needling?</summary>
+          <p>
+            Very thin needles are placed into tight spots in a muscle to help ease tension, with
+            nothing injected. I use it on the shoulders, arms, back and legs, and it can be
+            combined with a massage in the same session.
+          </p>
+        </details>
+        <details>
           <summary>Should I book 30 or 60 minutes?</summary>
           <p>
             Thirty minutes suits one focused area — a neck, a low back, a calf. If there's more
@@ -578,6 +649,8 @@
               <option>Remedial — 30 min ($75)</option>
               <option>Relaxation — 60 min ($120)</option>
               <option>Sports Taping</option>
+              <option>Dry Needling — 60 min ($120)</option>
+              <option>Dry Needling — 30 min ($75)</option>
               <option>Not sure — please advise</option>
             </select>
           </div>
@@ -612,6 +685,14 @@
       <img src="assets/img/logo-lockup.png" alt="My Massage Guy" width="1134" height="438">
       <p>Helping you move better and feel better.</p>
     </div>
+
+    <nav class="footer__nav" aria-label="Services">
+      <h3>Services</h3>
+      <a href="/remedial-massage-albury">Remedial Massage Albury</a>
+      <a href="/relaxation-massage-albury">Relaxation Massage Albury</a>
+      <a href="/sports-taping-albury">Sports Taping Albury</a>
+      <a href="/dry-needling-albury">Dry Needling Albury</a>
+    </nav>
 
     <nav class="footer__nav" aria-label="Footer">
       <h3>Explore</h3>
@@ -657,6 +738,6 @@
   </span>
 </a>
 
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=2" defer></script>
 </body>
 </html>

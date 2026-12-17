@@ -60,6 +60,36 @@
     if (window.innerWidth > 960 && nav.classList.contains('is-open')) closeNav();
   });
 
+  /* Services dropdown ------------------------------------------------------ */
+  var group = document.getElementById('nav-services');
+  if (group) {
+    var toggle = group.querySelector('.nav__toggle');
+
+    var setGroup = function (open) {
+      group.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Hide all services' : 'Show all services');
+    };
+
+    toggle.addEventListener('click', function () {
+      setGroup(!group.classList.contains('is-open'));
+    });
+
+    group.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setGroup(false);
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!group.contains(e.target)) setGroup(false);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || !group.classList.contains('is-open')) return;
+      if (group.contains(document.activeElement)) toggle.focus();
+      setGroup(false);
+    });
+  }
+
   /* Reveal on scroll ------------------------------------------------------- */
   var targets = document.querySelectorAll(
     '.sec-head, .strip__item, .card, .rate, .mobile__copy, .mobile__areas, ' +
