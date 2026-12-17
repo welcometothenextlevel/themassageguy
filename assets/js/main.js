@@ -93,7 +93,7 @@
   /* Reveal on scroll ------------------------------------------------------- */
   var targets = document.querySelectorAll(
     '.sec-head, .strip__item, .card, .rate, .mobile__copy, .mobile__areas, ' +
-    '.about__copy, .about__photo, .steps li, .faq__list, .book__intro, .book__form, .pricing__note'
+    '.about__copy, .about__photo, .clinic__photos img, .session > img, .steps li, .faq__list, .book__intro, .book__form, .pricing__note'
   );
 
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

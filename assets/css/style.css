@@ -311,6 +311,17 @@ ul,ol{margin:0; padding:0; list-style:none}
   border-radius:50%; background:var(--blue);
 }
 
+/* ── Clinic ────────────────────────────────────────────────── */
+.clinic{background:var(--paper-2); border-bottom:1px solid var(--line)}
+.clinic .sec-head{margin-bottom:clamp(28px,3.4vw,44px)}
+.clinic__photos{
+  margin:0; display:grid; gap:clamp(12px,1.4vw,18px);
+  grid-template-columns:minmax(0,2fr) minmax(0,1fr);
+}
+.clinic__photos img,.session > img{width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--radius)}
+.clinic__photos img:first-child{grid-row:span 2; height:100%; aspect-ratio:auto}
+.clinic__photos figcaption{grid-column:1 / -1; font-size:15.5px; color:var(--ink-soft)}
+
 /* ── Process ───────────────────────────────────────────────── */
 .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(22px,3vw,34px); counter-reset:step}
 .steps li{padding-top:26px; border-top:2px solid var(--ink)}
@@ -413,6 +424,9 @@ ul,ol{margin:0; padding:0; list-style:none}
 .svc ~ .section .sec-head--left{margin-bottom:0}
 .svc__grid .areas{grid-template-columns:1fr}
 .svc__grid .areas li:last-child{border-bottom:0; padding-bottom:0}
+
+.session{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:clamp(32px,4.4vw,60px); align-items:start}
+.session .steps{grid-template-columns:1fr 1fr}
 
 .btn--line{border-color:#b9c5d6; color:var(--ink)}
 .btn--line:hover{border-color:var(--blue); color:var(--blue-dark)}
@@ -565,7 +579,9 @@ ul,ol{margin:0; padding:0; list-style:none}
   body.nav-open{position:fixed; left:0; right:0; width:100%; overflow:hidden}
 
   .cards{grid-template-columns:1fr; max-width:620px; margin-inline:auto}
-  .pricing__inner,.mobile__grid,.about__grid,.faq__inner,.book__grid,.svc__grid{grid-template-columns:1fr}
+  .pricing__inner,.mobile__grid,.about__grid,.faq__inner,.book__grid,.svc__grid,.session{grid-template-columns:1fr}
+  .clinic__photos{grid-template-columns:1fr 1fr}
+  .clinic__photos img:first-child{grid-column:1 / -1; grid-row:auto; height:auto; aspect-ratio:4/3}
   .sec-head--left{max-width:none}
   .about__photo{order:-1}
   .about__photo img{width:min(72%,280px)}
@@ -595,7 +611,8 @@ ul,ol{margin:0; padding:0; list-style:none}
   .strip__item{padding-inline:0; border-right:0; border-bottom:1px solid var(--line)}
   .strip__item:last-child{border-bottom:0}
 
-  .steps{grid-template-columns:1fr}
+  .steps,.session .steps{grid-template-columns:1fr}
+  .clinic__photos{grid-template-columns:1fr}
   .steps li{padding-top:20px}
 
   .rate{flex-wrap:wrap; gap:6px}
